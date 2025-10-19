@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Kowshik Potti</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <script src="https://cdn.jsdelivr.net/npm/wordcloud@2.1.0/dist/wordcloud.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.17/d3.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3-cloud/1.2.5/d3.layout.cloud.min.js"></script>
+    <noscript
+      ><link rel="stylesheet" href="assets/css/noscript.css"
+    /></noscript>
+  </head>
+  <body class="is-preload">
+    <!-- Wrapper -->
+    <div id="wrapper">
+      <!-- Header -->
+      <header id="header">
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+        <div class="logo">
+          <span class="icon fa-gem"></span>
+        </div>
+        <div class="content">
+          <div class="inner">
+            <h1>Kowshik Potti</h1>
+            <p>VLSI Engineer | Digital Design Engineer | FPGA Engineer</p>
+          </div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#intro">About</a></li>
+            <li><a href="#exp">Experience</a></li>
+            <li><a href="#project">Projects</a></li>
+            <li><a href="#certi">Course work</a></li>
+            <li><a href="#skill">Skills</a></li>
+            <li><a href="#publication">Publications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+      <br />
+      <ul class="icons">
+        <li>
+          <a
+            href="mailto:kowshik80743@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="fa fa-envelope"
+            ><span class="label"></span
+          ></a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/kowshik-potti/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon brands fa-linkedin"
+            ><span class="label">LinkedIn</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="https://github.com/kowshik80s"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon brands fa-github"
+            ><span class="label">GitHub</span></a
+          >
+        </li>
+      </ul>
+
+      <!-- Main -->
+      <div id="main">
+        <!-- Intro -->
+        <article id="intro">
+          <h2 class="major">Intro</h2>
+          <span class="image main"
+            ><img src="images/abc.jpg" alt="" class="main-img-photo"
+          /></span>
+          <p>
+            Namaskaram!<br />
+            "శాంతిని అన్వేషించండి, మీ సత్ఫలితాన్ని గౌరవించండి, ఆనందం మనసులోంచి
+            ప్రవహించనివ్వండి."<br />
+            <span class="quote-eng-kow"
+              ><b>Meaning: </b>"Seek Serenity, honor your worth, and let
+              happiness flow from within"</span
+            ><br />
+            <br />
+            My name is Kowshik Potti, hailing from Nellore, Andhra Pradesh. I am
+            currently in my final year pursuing a Bachelor of Technology in
+            Electronics and Communication Engineering (ECE) at Mohan Babu
+            University, Tirupati. My academic foundation in signals and systems,
+            digital electronics, and communication theory has fostered a strong
+            interest in VLSI and Communication System design, particularly in
+            translating theoretical signal concepts into practical hardware
+            implementations.
+          </p>
+          <p>
+            Throughout my academic journey and internship experiences, I have
+            gained hands-on expertise in Verilog-based digital circuit design,
+            FPGA prototyping, and communication protocol development. I have
+            successfully designed and implemented SPI, UART, and I²C interfaces
+            on FPGA platforms including Basys3, PYNQ-Z2, and ZedBoard, enabling
+            real-time data acquisition and inter-module communication.
+            Currently, I am working on the performance analysis of a 32-bit MAC
+            unit using Pass Transistor-Based Positive Feedback Adiabatic Logic
+            (PFAL) for DSP applications, where I design and analyze the unit in
+            Tanner EDA with 16nm CMOS technology, achieving improved power
+            efficiency and speed compared to prior research.
+          </p>
+          <p>
+            Driven by a passion for innovation in VLSI and Communication
+            Engineering, I am committed to developing scalable, reliable, and
+            cutting-edge digital solutions. I aim to leverage my technical
+            skills, theoretical knowledge, and practical experience to
+            contribute to the advancement of modern semiconductor and
+            communication technologies, while continuously learning and adapting
+            to emerging industry trends.
+          </p>
+        </article>
+        <!-- Certification -->
+        <article id="certi">
+          <h2 class="major">Course work</h2>
+          <h3>Academic courses</h3>
+          <ul style="“list-style-type: square”">
+            <li>Signals and Systems</li>
+            <li>Digital Signal Processing</li>
+            <li>Very large scale integration (VLSI)</li>
+            <li>Linear Control Systems</li>
+            <li>Embedded Systems</li>
+            <li>Image processing</li>
+            <li>Probability and Scholastic Process</li>
+            <li>Computer Networks</li>
+            <li>Python for beginners</li>
+            <li>Digital Communications</li>
+            <li>Analog Communications</li>
+          </ul>
+          <h3>Certifications</h3>
+          <ul style="“list-style-type: square”">
+            <li>VLSI System Design Engineer</li>
+            <li>Embedded System Design Engineer</li>
+            <li>Deep Learning Engineer</li>
+          </ul>
+        </article>
+        <!-- Project -->
+        <article id="project">
+          <h2 class="major">VLSI Projects</h2>
+          <h3>SPI Interface Implementation on FPGA</h3>
+          <p>
+            Developed and verified a Serial Peripheral Interface (SPI) protocol
+            for real-time communication.
+          </p>
+          <ul style="“list-style-type: square”">
+            <li><b>Tools & Technology: </b>Vivado / ISE Design Suite</li>
+            <li><b>Language: </b>Verilog</li>
+            <li><b>Board: </b>Basys3 FPGA</li>
+          </ul>
+          <h3>UART Communication System on FPGA</h3>
+          <p>
+            Implemented a UART module to enable serial data transmission and
+            reception between modules.
+          </p>
+          <ul style="“list-style-type: square”">
+            <li><b>Tools & Technology: </b>Vivado / PYNQ-Z2 IDE</li>
+            <li><b>Language: </b>Verilog</li>
+            <li><b>Board: </b>PYNQ-Z2 FPGA</li>
+          </ul>
+          <h3>I²C Protocol Design on FPGA</h3>
+          <p>
+            Designed and tested an I²C interface for multi-device communication
+            on a shared bus.
+          </p>
+          <ul style="“list-style-type: square”">
+            <li><b>Tools & Technology: </b>Vivado / Xilinx SDK</li>
+            <li><b>Language: </b>Verilog</li>
+            <li><b>Board: </b>ZedBoard FPGA</li>
+          </ul>
+          <h2 class="major">Other Projects</h2>
+          <h3>
+            Performance Analysis of 32-bit MAC Unit using Pass Transistor-Based
+            Positive Feedback Adiabatic Logic for DSP Applications (Ongoing)
+          </h3>
+          <p>
+            Designed and simulated a 32-bit Multiply–Accumulate (MAC) Unit using
+            Pass Transistor-Based Positive Feedback Adiabatic Logic (PFAL) in
+            Tanner EDA.
+          </p>
+          <ul style="“list-style-type: square”">
+            <li>
+              Utilized 16nm CMOS technology for layout and transient analysis to
+              evaluate power, delay, and energy efficiency.
+            </li>
+            <li>
+              Compared the proposed design with conventional CMOS MAC
+              architectures from existing research, demonstrating notable
+              reductions in dynamic power consumption and enhanced computational
+              speed.
+            </li>
+            <li>
+              Targeted low-power DSP applications, showcasing suitability for
+              embedded signal processing and AI accelerators.
+            </li>
+          </ul>
+          <h3>
+            Design and Implementation of SPI-Controlled Light Sensor Display on
+            Basys3 FPGA
+          </h3>
+          <p>
+            Implemented a Serial Peripheral Interface (SPI) communication
+            protocol using Verilog HDL on the Basys3 FPGA.
+          </p>
+          <ul style="“list-style-type: square”">
+            <li>
+              Interfaced a PmodALS light sensor to acquire real-time light
+              intensity data and designed a BCD conversion module for display.
+            </li>
+            <li>
+              Developed a dynamic 7-segment display driver to visualize sensor
+              readings in real time.
+            </li>
+            <li>
+              Focused on modular design, enabling protocol reuse and expansion
+              for multi-sensor embedded systems.
+            </li>
+          </ul>
+          <h3>Smart Power Theft Detection System using ZedBoard (FPGA)</h3>
+          <p>
+            Developed an FPGA-based power theft detection prototype using
+            current comparison methodology on ZedBoard.
+          </p>
+          <ul style="“list-style-type: square”">
+            <li>
+              Integrated GSM/GPRS for real-time theft alerts and GPS-based
+              localization for mapping theft incidents.
+            </li>
+            <li>
+              Implemented Verilog modules for data acquisition, comparison, and
+              communication interfacing.
+            </li>
+            <li>
+              Designed the system as a Scalable IoT-Enabled Smart Grid Solution,
+              emphasizing hardware-level security and energy monitoring.
+            </li>
+          </ul>
+          <h3>
+            Fault-Tolerant Compressor-Based Approximate Multiplier for Image
+            Processing Applications
+          </h3>
+          <p>
+            Designed a 4:2 compressor-based approximate multiplier in Verilog on
+            the Nexys A7 FPGA platform.
+          </p>
+          <ul style="“list-style-type: square”">
+            <li>
+              Integrated fault-tolerant logic techniques to ensure reliable
+              performance under soft error conditions common in image
+              processing.
+            </li>
+            <li>
+              Compared results with tree-based multipliers through synthesis and
+              implementation, achieving improved LUT utilization, timing
+              efficiency, and reduced power consumption.
+            </li>
+            <li>
+              Verified the design using image filtering and edge detection
+              algorithms, demonstrating effective trade-offs between accuracy
+              and hardware efficiency.
+            </li>
+          </ul>
+        </article>
+
+        <!-- AI Abhi
+						<article id="bot">
+							<style>
+								iframe {
+									width: 100%; /* Default width */
+									height: 1000px; /* Default height */
+								}
+						
+								@media (max-width: 768px) {
+									iframe {
+										height: 800px; /* Adjust height for smaller screens */
+									}
+								}
+						
+								@media (max-width: 480px) {
+									iframe {
+										height: 600px; /* Adjust height for even smaller screens */
+									}
+								}
+							</style>
+							<iframe
+								src="https://abhishekmoguluri-abhishek-gpt.hf.space"
+								frameborder="0"
+								width="550"
+								height="1000"
+							></iframe>
+						</article> -->
+
+        <!-- Work -->
+        <article id="exp">
+          <h2 class="major">Internship</h2>
+          <span class="image main"
+            ><img src="images/IITB.jpg" alt="" class="internship-images"
+          /></span>
+          <h3>IIT Bhubaneswar — Research Intern (Offline)</h3>
+          <h4><i>Intern</i></h4>
+          <ul style="“list-style-type: square”">
+            <li>
+              Completed an 8-week summer internship focused on FPGA-based
+              digital design and communication protocol implementation.
+            </li>
+            <li>
+              Designed and verified SPI, UART, and I²C communication protocols
+              on the Basys3 FPGA board using Verilog HDL.
+            </li>
+            <li>
+              Interfaced a PmodALS light sensor via SPI, processed data through
+              BCD conversion, and displayed results on a 7-segment display.
+            </li>
+            <li>
+              Worked on the PYNQ-Z2 board to develop and test fundamental
+              digital circuits, strengthening expertise in hardware prototyping
+              and FPGA validation.
+            </li>
+          </ul>
+          <span class="image main"
+            ><img src="images/DEC.jpg" alt="" class="internship-images"
+          /></span>
+          <h3>Sybiomics Technologies Pvt. Ltd</h3>
+          <h4><i>Intern</i></h4>
+          <ul style="“list-style-type: square”">
+            <li>
+              Learned the fundamental concepts of digital design including
+              number systems, logic gates, and Boolean algebra.
+            </li>
+            <li>
+              Implemented and simulated a wide range of combinational and
+              sequential circuits such as adders, multiplexers, flip-flops, and
+              counters.
+            </li>
+            <li>
+              Gained hands-on experience in Vivado and EDA Playground for RTL
+              coding, simulation, analysis, and synthesis.
+            </li>
+            <li>
+              Developed and verified an 8B/10B Encoder using Verilog HDL as part
+              of the internship project.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Skills -->
+        <article id="skill">
+          <h2 class="major">Skills</h2>
+          <ul>
+            <li><b>Languages:</b> Python, Verilog, C, System Verilog</li>
+            <li><b>Technologies:</b> HTML, CSS, Bootstrap, SQL</li>
+            <li>
+              <b>Tools:</b> Xilinx Vivado, EDA Playground, Ansys, Vitis, LT
+              Spice, Cadence Virtuoso, Synopsis
+            </li>
+            <li><b>Software Tools:</b> Jupyter, Google Colab, Visual Studio</li>
+            <li>
+              <b>FPGA Boards:</b> Basys3, Pynq Z2, Pynq ZU, Boolean Board, Nexas
+              A7 (50T), ZC-702 Board, Zed Board
+            </li>
+            <li>
+              <b>Soft Skills:</b> Leadership, Event Management, Writing, Public
+              Speaking, Time Management
+            </li>
+          </ul>
+        </article>
+        <article id="publication">
+          <section class="publications-section">
+            <h2 class="section-title">📚 Publications & Patents</h2>
+            <ul class="publications-list">
+              <li>
+                <b>1.</b> Fault-Tolerant Compressor-Based Approximate Multiplier
+                for Image Processing Applications <span>(ICEC2NT 2025)</span>
+              </li>
+              <li>
+                <b>2.</b> FPGA-Based Smart Electricity Theft Detection System
+                <span>(ICEC2NT 2025)</span>
+              </li>
+              <li>
+                <b>3.</b> Immersive Multi-Agent Solutions for the Urban Future
+                <span>(IECOM 2025)</span>
+              </li>
+              <li>
+                <b>4.</b> Classify Crop Leaf Diseases Using LBP and Color
+                Histograms in MATLAB with GUI Support <span>(IECOM 2025)</span>
+              </li>
+              <li>
+                <b>5.</b> SMELLTECH: Innovating Crime Detection Beyond Canine
+                Capabilities <span>(NCABCD 2024)</span>
+              </li>
+              <li>
+                <b>6.</b> Optimized Multiplier for Signal (IPI) —
+                <i>Patent Filed</i>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!-- Contact -->
+        <article id="contact">
+          <h2 class="major">Contact</h2>
+          <ul class="icons">
+            <li>
+              <a
+                href="mailto:kowshik80743@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="fa fa-envelope"
+                ><span class="label"></span
+              ></a>
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/kowshik-potti/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="icon brands fa-linkedin"
+                ><span class="label">LinkedIn</span></a
+              >
+            </li>
+          </ul>
+          <form method="POST" action="https://formspree.io/f/xdkwjgvk">
+            <div class="fields">
+              <div class="field half">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" />
+              </div>
+              <div class="field half">
+                <label for="email">Email</label>
+                <input type="text" name="email" id="email" />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="4"></textarea>
+              </div>
+            </div>
+            <ul class="actions">
+              <li>
+                <input type="submit" value="Send Message" class="primary" />
+              </li>
+              <li><input type="reset" value="Reset" /></li>
+            </ul>
+          </form>
+        </article>
+
+        <article id="elements">
+          <h2 class="major">Elements</h2>
+
+          <section>
+            <h3 class="major">Text</h3>
+            <p>
+              This is <b>bold</b> and this is <strong>strong</strong>. This is
+              <i>italic</i> and this is <em>emphasized</em>. This is
+              <sup>superscript</sup> text and this is <sub>subscript</sub> text.
+              This is <u>underlined</u> and this is code:
+              <code>for (;;) { ... }</code>. Finally,
+              <a href="#">this is a link</a>.
+            </p>
+            <hr />
+            <h2>Heading Level 2</h2>
+            <h3>Heading Level 3</h3>
+            <h4>Heading Level 4</h4>
+            <h5>Heading Level 5</h5>
+            <h6>Heading Level 6</h6>
+            <hr />
+            <h4>Blockquote</h4>
+            <blockquote>
+              Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis
+              sagittis eget tempus euismod. Vestibulum ante ipsum primis in
+              faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat
+              ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in
+              faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.
+            </blockquote>
+            <h4>Preformatted</h4>
+            <pre><code>i = 0;
+
+ while (!deck.isInOrder()) {
+    print 'Iteration ' + i;
+    deck.shuffle();
+    i++;
+}
+
+print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
+          </section>
+
+          <section>
+            <h3 class="major">Lists</h3>
+
+            <h4>Unordered</h4>
+            <ul>
+              <li>Dolor pulvinar etiam.</li>
+              <li>Sagittis adipiscing.</li>
+              <li>Felis enim feugiat.</li>
+            </ul>
+
+            <h4>Alternate</h4>
+            <ul class="alt">
+              <li>Dolor pulvinar etiam.</li>
+              <li>Sagittis adipiscing.</li>
+              <li>Felis enim feugiat.</li>
+            </ul>
+
+            <h4>Ordered</h4>
+            <ol>
+              <li>Dolor pulvinar etiam.</li>
+              <li>Etiam vel felis viverra.</li>
+              <li>Felis enim feugiat.</li>
+              <li>Dolor pulvinar etiam.</li>
+              <li>Etiam vel felis lorem.</li>
+              <li>Felis enim et feugiat.</li>
+            </ol>
+            <h4>Icons</h4>
+            <ul class="icons">
+              <li>
+                <a href="#" class="icon brands fa-twitter"
+                  ><span class="label">Twitter</span></a
+                >
+              </li>
+              <li>
+                <a href="#" class="icon brands fa-facebook-f"
+                  ><span class="label">Facebook</span></a
+                >
+              </li>
+              <li>
+                <a href="#" class="icon brands fa-instagram"
+                  ><span class="label">Instagram</span></a
+                >
+              </li>
+              <li>
+                <a href="#" class="icon brands fa-github"
+                  ><span class="label">Github</span></a
+                >
+              </li>
+            </ul>
+
+            <h4>Actions</h4>
+            <ul class="actions">
+              <li><a href="#" class="button primary">Default</a></li>
+              <li><a href="#" class="button">Default</a></li>
+            </ul>
+            <ul class="actions stacked">
+              <li><a href="#" class="button primary">Default</a></li>
+              <li><a href="#" class="button">Default</a></li>
+            </ul>
+          </section>
+
+          <section>
+            <h3 class="major">Table</h3>
+            <h4>Default</h4>
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Item One</td>
+                    <td>Ante turpis integer aliquet porttitor.</td>
+                    <td>29.99</td>
+                  </tr>
+                  <tr>
+                    <td>Item Two</td>
+                    <td>Vis ac commodo adipiscing arcu aliquet.</td>
+                    <td>19.99</td>
+                  </tr>
+                  <tr>
+                    <td>Item Three</td>
+                    <td>Morbi faucibus arcu accumsan lorem.</td>
+                    <td>29.99</td>
+                  </tr>
+                  <tr>
+                    <td>Item Four</td>
+                    <td>Vitae integer tempus condimentum.</td>
+                    <td>19.99</td>
+                  </tr>
+                  <tr>
+                    <td>Item Five</td>
+                    <td>Ante turpis integer aliquet porttitor.</td>
+                    <td>29.99</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="2"></td>
+                    <td>100.00</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <h4>Alternate</h4>
+            <div class="table-wrapper">
+              <table class="alt">
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Item One</td>
+                    <td>Ante turpis integer aliquet porttitor.</td>
+                    <td>29.99</td>
+                  </tr>
+                  <tr>
+                    <td>Item Two</td>
+                    <td>Vis ac commodo adipiscing arcu aliquet.</td>
+                    <td>19.99</td>
+                  </tr>
+                  <tr>
+                    <td>Item Three</td>
+                    <td>Morbi faucibus arcu accumsan lorem.</td>
+                    <td>29.99</td>
+                  </tr>
+                  <tr>
+                    <td>Item Four</td>
+                    <td>Vitae integer tempus condimentum.</td>
+                    <td>19.99</td>
+                  </tr>
+                  <tr>
+                    <td>Item Five</td>
+                    <td>Ante turpis integer aliquet porttitor.</td>
+                    <td>29.99</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="2"></td>
+                    <td>100.00</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </section>
+
+          <section>
+            <h3 class="major">Buttons</h3>
+            <ul class="actions">
+              <li><a href="#" class="button primary">Primary</a></li>
+              <li><a href="#" class="button">Default</a></li>
+            </ul>
+            <ul class="actions">
+              <li><a href="#" class="button">Default</a></li>
+              <li><a href="#" class="button small">Small</a></li>
+            </ul>
+            <ul class="actions">
+              <li>
+                <a href="#" class="button primary icon solid fa-download"
+                  >Icon</a
+                >
+              </li>
+              <li>
+                <a href="#" class="button icon solid fa-download">Icon</a>
+              </li>
+            </ul>
+            <ul class="actions">
+              <li><span class="button primary disabled">Disabled</span></li>
+              <li><span class="button disabled">Disabled</span></li>
+            </ul>
+          </section>
+
+          <section>
+            <h3 class="major">Form</h3>
+            <form method="post" action="#">
+              <div class="fields">
+                <div class="field half">
+                  <label for="demo-name">Name</label>
+                  <input
+                    type="text"
+                    name="demo-name"
+                    id="demo-name"
+                    value=""
+                    placeholder="Jane Doe" />
+                </div>
+                <div class="field half">
+                  <label for="demo-email">Email</label>
+                  <input
+                    type="email"
+                    name="demo-email"
+                    id="demo-email"
+                    value=""
+                    placeholder="jane@untitled.tld" />
+                </div>
+                <div class="field">
+                  <label for="demo-category">Category</label>
+                  <select name="demo-category" id="demo-category">
+                    <option value="">-</option>
+                    <option value="1">Manufacturing</option>
+                    <option value="1">Shipping</option>
+                    <option value="1">Administration</option>
+                    <option value="1">Human Resources</option>
+                  </select>
+                </div>
+                <div class="field half">
+                  <input
+                    type="radio"
+                    id="demo-priority-low"
+                    name="demo-priority"
+                    checked />
+                  <label for="demo-priority-low">Low</label>
+                </div>
+                <div class="field half">
+                  <input
+                    type="radio"
+                    id="demo-priority-high"
+                    name="demo-priority" />
+                  <label for="demo-priority-high">High</label>
+                </div>
+                <div class="field half">
+                  <input type="checkbox" id="demo-copy" name="demo-copy" />
+                  <label for="demo-copy">Email me a copy</label>
+                </div>
+                <div class="field half">
+                  <input
+                    type="checkbox"
+                    id="demo-human"
+                    name="demo-human"
+                    checked />
+                  <label for="demo-human">Not a robot</label>
+                </div>
+                <div class="field">
+                  <label for="demo-message">Message</label>
+                  <textarea
+                    name="demo-message"
+                    id="demo-message"
+                    placeholder="Enter your message"
+                    rows="6"></textarea>
+                </div>
+              </div>
+              <ul class="actions">
+                <li>
+                  <input type="submit" value="Send Message" class="primary" />
+                </li>
+                <li><input type="reset" value="Reset" /></li>
+              </ul>
+            </form>
+          </section>
+        </article>
+      </div>
+
+      <!-- Footer -->
+      <footer id="footer">
+        <p class="copyright">kowshik shetty</p>
+      </footer>
+    </div>
+
+    <!-- BG -->
+    <div id="bg"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
